@@ -1,0 +1,110 @@
+body
+{
+	background-color:#000000;
+	color:lightgray;
+	font-size:28px;
+	font-family: 'Inconsolata', monospace;
+}
+
+#pojemnik
+{
+width:900px;
+margin-left:auto;
+margin-right:auto;
+}
+
+#plansza
+{
+width:900px;
+margin-top:50px;	
+margin-bottom:50px;
+text-align:center;
+font-size:48px;	
+min-height:60px;
+}
+
+#szubienica
+{
+	float:left;
+	width:450px;
+	text-align:center;
+	min-height:280px;
+}
+#alfabet
+{
+	float:left;
+	width:450px;
+    text-align:center;
+	min-height:280px;
+}
+#przyciski
+{
+  width:220px;	
+  margin-left:115px;
+  margin-right:115px;  
+}
+
+.litera
+{
+	width:30px;
+	height:30px;
+	text-align:center;
+	padding:5px;
+	margin:5px;
+	border:3px solid gray;
+	float:left;
+	cursor:pointer;
+	border-radius:15px;
+	
+}
+.litera:hover
+{
+	background-color:#222222
+	color:white;
+	border:3px solid white;
+}
+.reset
+{
+	color:green;
+	cursor:pointer;
+	font-size:48px;
+}
+.reset:hover
+{
+	color:white;
+}
+.reset1
+{
+	color:red;
+	cursor:pointer;
+	font-size:48px;
+}
+.reset1:hover
+{
+	color:white;
+}
+.przyc1
+{
+	margin:5px;
+	color:red;
+	width: 100px;
+	height:25px;
+	border:3px solid red;
+	border-radius:15px;
+	cursor:default;
+}
+.przyc2
+{
+	margin:5px;
+	color:green;
+	width: 100px;
+	height:25px;
+	border:3px solid green;
+	border-radius:15px;
+	cursor:pointer;
+}
+.wpisywanie
+{
+ width:210px;
+ border:3px solid blue;
+}
